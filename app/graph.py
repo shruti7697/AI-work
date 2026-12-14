@@ -81,8 +81,6 @@ builder.add_edge("safety_fallback",END)
 buffer = InMemorySaver()
 graph = builder.compile(checkpointer=buffer)
 
-#my AI work 
-#how do you do 
 
 
 
